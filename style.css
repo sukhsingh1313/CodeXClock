@@ -1,0 +1,44 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right,#508d8b,#3498db);
+    font-family: 'poppins',sans-serif;
+    color: white;
+    margin: 0;
+}
+.clock{
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+#time{
+    font-size: 4rem;
+    letter-spacing: 2px;
+}
+#date{
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+.clock h1:first-child {
+font-size: 3rem;
+background: linear-gradient(90deg, #ff6a00, #edb3a9, #8c16a9, #48c6ef);
+background-size: 400% 400%;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+animation: gradientText 8s ease infinite, glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes gradientText {
+0% { background-position: 0% 50%; }
+50% { background-position: 100% 50%; }
+100% { background-position: 0% 50%; }
+}
+
+@keyframes glow {
+from { text-shadow: 0 0 10px #ff6a00, 0 0 20px #ee0979; }
+to { text-shadow: 0 0 20px #06beb6, 0 0 40px #48c6ef; }
+}
